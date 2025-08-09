@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Chandra Hospital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="./SCH_Logo.png" alt="Sri Chandra Hospital Logo">
+            Sri Chandra Hospital
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#specialties">Specialties</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointment</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="hamburger">☰</div>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Your Partner in Women’s Health & Fertility</h1>
+        <p>Expert care in gynecology, fertility, and cosmetic procedures</p>
+        <a href="#appointment" class="btn book-appointment">Book Appointment</a>
+    </section>
+
+    <section class="section quick-links" id="quick-links">
+        <h2>Quick Links</h2>
+        <div class="cards">
+            <a href="#specialties" class="card">Our Specialties</a>
+            <a href="#doctors" class="card">Meet Our Doctors</a>
+            <a href="#appointment" class="card book-appointment">Book Appointment</a>
+            <a href="#contact" class="card">Contact Us</a>
+        </div>
+    </section>
+
+    <section class="section" id="specialties">
+        <h2>Our Specialties</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>🌸 Fertility Enhancing Operations</h3>
+                <p>Advanced procedures including operative laparoscopy for PCOD, endometriosis, fibroids, adhesiolysis, and tubal recanalisation.</p>
+                <p><strong>Lead Doctor:</strong> Dr. P. Chandramathi</p>
+            </div>
+            <div class="card">
+                <h3>🤰 Obstetrics</h3>
+                <p>Comprehensive care for high-risk pregnancies, normal and complex deliveries, and transvaginal sonography (TVS).</p>
+                <p><strong>Lead Doctor:</strong> Dr. P. Vaishnavi</p>
+            </div>
+            <div class="card">
+                <h3>🌼 Gynecology</h3>
+                <p>Routine uterine operations, laparoscopic-assisted vaginal hysterectomy, and hysteroscopic surgeries for gynecological issues.</p>
+                <p><strong>Lead Doctor:</strong> Dr. P. Vaishnavi</p>
+            </div>
+            <div class="card">
+                <h3>💫 Cosmetic Gynecology</h3>
+                <p>Laser procedures, vaginal rejuvenation, labioplasty, hymenoplasty, and skin lightening for intimate areas.</p>
+                <p><strong>Lead Doctor:</strong> Dr. P. Chandramathi</p>
+            </div>
+            <div class="card">
+                <h3>🩺 Urinary Incontinence</h3>
+                <p>Pelvic floor exercises, Moola Bandha Kriya, non-surgical treatments, and stress incontinence management.</p>
+                <p><strong>Lead Doctor:</strong> Dr. P. Vaishnavi</p>
+            </div>
+            <div class="card">
+                <h3>🌿 Infertility & Infections</h3>
+                <p>Infertility treatments, vaginal infection management, postpartum care, and recurrent UTI counseling.</p>
+                <p><strong>Lead Doctor:</strong> Dr. P. Chandramathi</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section doctor-section" id="doctors">
+        <h2>Meet Our Expert Doctors</h2>
+        <div class="cards doctor-cards">
+            <div class="card doctor-card" data-doctor="vaishnavi">
+                <div class="doctor-card-inner">
+                    <div class="doctor-image">
+                        <img src="vaishnavi.jpeg" alt="Dr. P. Vaishnavi, Obstetrician & Gynecologist">
+                    </div>
+                    <div class="doctor-details">
+                        <h3>
+                            Dr. P. Vaishnavi, MS (OBG)
+                            <span class="specialty-badge"><i class="fas fa-user-md"></i> Laparoscopic Surgeon</span>
+                        </h3>
+                        <p class="quick-bio" data-tooltip="Expert in obstetrics, gynecology, and pelvic reconstructive surgery with advanced laparoscopic techniques."><strong>Obstetrician & Gynecologist</strong></p>
+                        <div class="details">
+                            <p><strong>Qualifications:</strong> MS (Obstetrics & Gynecology)</p>
+                            <p><strong>Specialties:</strong> Obstetrics, Gynecology, Laparoscopic Surgery, Pelvic Reconstructive Surgery</p>
+                            <div class="button-group">
+                                <a href="#appointment" class="btn book-appointment" data-doctor-id="vaishnavi">Book Appointment</a>
+                                <a href="#" class="btn more-details" data-doctor-id="vaishnavi" aria-expanded="false">More Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card doctor-card" data-doctor="chandramathi">
+                <div class="doctor-card-inner">
+                    <div class="doctor-image">
+                        <img src="chandramathi.jpeg"Dr. P. Chandramathi, Obstetrician & Gynecologist">
+                    </div>
+                    <div class="doctor-details">
+                        <h3>
+                            Dr. P. Chandramathi, MS (OBG), FICOG
+                            <span class="specialty-badge"><i class="fas fa-baby"></i> Infertility Specialist</span>
+                        </h3>
+                        <p class="quick-bio" data-tooltip="Renowned for expertise in infertility treatments and cosmetic gynecology, with a compassionate approach."><strong>Obstetrician & Gynecologist</strong></p>
+                        <div class="details">
+                            <p><strong>Qualifications:</strong> MS (Obstetrics & Gynecology), FICOG</p>
+                            <p><strong>Specialties:</strong> Obstetrics, Gynecology, Cosmetic Gynecology, Infertility Treatment</p>
+                            <div class="button-group">
+                                <a href="#appointment" class="btn book-appointment" data-doctor-id="chandramathi">Book Appointment</a>
+                                <a href="#" class="btn more-details" data-doctor-id="chandramathi" aria-expanded="false">More Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="detailed-card-popup" id="vaishnavi-details" role="dialog" aria-modal="true">
+        <span class="close-btn">×</span>
+        <img src="vaishnavi.jpeg" alt="Dr. P. Vaishnavi">
+        <h3>Dr. P. Vaishnavi, MS (OBG)</h3>
+        <p><strong>Obstetrician & Gynecologist</strong> – Laparoscopic Surgeon</p>
+        <p>Dr. P. Vaishnavi is an expert in women’s health, specializing in obstetrics, gynecology, laparoscopic surgery, and pelvic reconstructive surgery.</p>
+        <div class="specialty-highlights">
+            <h4>Specialty Highlights</h4>
+            <ul>
+                <li><i class="fas fa-user-md"></i> Advanced Laparoscopic Techniques</li>
+                <li><i class="fas fa-female"></i> High-Risk Pregnancy Management</li>
+                <li><i class="fas fa-heartbeat"></i> Pelvic Reconstructive Surgery</li>
+            </ul>
+        </div>
+        <p><strong>Qualifications:</strong> MS (Obstetrics & Gynecology)</p>
+        <p><strong>Registration:</strong> TSMC-FMR-14398</p>
+        <p><strong>Awards:</strong> Excellence in Laparoscopic Surgery 2023</p>
+        <p><strong>Availability:</strong> Mon-Fri, 9 AM - 5 PM</p>
+        <div class="contact-buttons">
+            <a href="https://wa.me/98666321790" class="btn whatsapp-btn" target="_blank">WhatsApp</a>
+            <a href="tel:+919866321790" class="btn call-btn">Call Us Now</a>
+        </div>
+    </div>
+
+    <div class="detailed-card-popup" id="chandramathi-details" role="dialog" aria-modal="true">
+        <span class="close-btn">×</span>
+        <img src="chandramathi.jpeg" alt="Dr. P. Chandramathi">
+        <h3>Dr. P. Chandramathi, MS (OBG), FICOG</h3>
+        <p><strong>Obstetrician & Gynecologist</strong> – Infertility Specialist</p>
+        <p>Dr. P. Chandramathi specializes in obstetrics, gynecology, cosmetic gynecology, and infertility treatments, providing compassionate and advanced care.</p>
+        <div class="specialty-highlights">
+            <h4>Specialty Highlights</h4>
+            <ul>
+                <li><i class="fas fa-baby"></i> Infertility Treatments</li>
+                <li><i class="fas fa-star"></i> Cosmetic Gynecology</li>
+                <li><i class="fas fa-female"></i> High-Risk Obstetrics</li>
+            </ul>
+        </div>
+        <p><strong>Qualifications:</strong> MS (Obstetrics & Gynecology), FICOG</p>
+        <p><strong>Awards:</strong> Women’s Health Advocate 2024</p>
+        <p><strong>Availability:</strong> Tue-Sat, 10 AM - 6 PM</p>
+        <div class="contact-buttons">
+            <a href="https://wa.me/9347884745" class="btn whatsapp-btn" target="_blank">WhatsApp</a>
+            <a href="tel:+919347884745" class="btn call-btn">Call Us Now</a>
+        </div>
+    </div>
+
+    <div id="loading-popup-container" class="popup-message-container">
+        <div class="popup-content">
+            <p id="loading-message-text">Submitting your request...</p>
+            <div class="timer-container">
+                <span id="timer-display">10</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="success-popup-container" class="popup-message-container">
+        <div class="popup-content">
+            <p id="success-message-text">Request submitted successfully!</p>
+        </div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <section class="section" id="appointment">
+        <h2>Book an Appointment</h2>
+        <form id="appointment-form" action="https://script.google.com/macros/s/AKfycbxsY-DT9WyVYYivcZwfMmVNJqZCTbq2uDne75HhihRJnq2DOg9Q2a8UN1qjsxP69tH8/exec" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="phone">Phone Number:</label>
+            <div class="phone-input-container">
+                <span class="country-code">+91</span>
+                <input type="tel" id="phone" name="phone" pattern="[6-9]{1}[0-9]{9}" maxlength="10" title="Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9." required>
+            </div>
+            <label for="doctor">Preferred Doctor:</label>
+            <select id="doctor" name="doctor" required>
+                <option value="">Any Doctor</option>
+                <option value="vaishnavi">Dr. P. Vaishnavi (Obstetrician & Gynecologist)</option>
+                <option value="chandramathi">Dr. P. Chandramathi (Obstetrician & Gynecologist)</option>
+            </select>
+            <label for="date">Appointment Date:</label>
+            <input type="date" id="date" name="date" required>
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+            <button type="submit">Submit Appointment</button>
+        </form>
+    </section>
+    
+    <section class="contact-section-wrapper" id="contact">
+        <div class="contact-header">
+            <h1>Contact Us</h1>
+            <p>Contact Sri Chandra Hospital, a leading provider of women's health and fertility services in Hyderabad and Karimnagar. Our expert team specializes in gynecology, obstetrics, and infertility treatments. For appointments and inquiries, connect with us through our contact form, phone numbers, or email. We are committed to providing exceptional healthcare and personalized support to all our patients.</p> 
+        </div>
+        <div class="contact-content">
+            <div class="contact-details-container">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Address</h3>
+                        <p><a href="https://maps.google.com/?q=4871+Sugar+Camp+Road,+Owatonna,+Minnesota,+55060" target="_blank">4871 Sugar Camp Road, Owatonna, Minnesota, 55060</a></p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Phone</h3>
+                        <p><a href="tel:571-457-2321">571-457-2321</a></p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Email</h3>
+                        <p><a href="mailto:ntomerwael@mflano.qa">ntomerwael@mflano.qa</a></p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3>WhatsApp</h3>
+                        <p><a href="https://wa.me/5714572321" target="_blank">571-457-2321</a></p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Instagram</h3>
+                        <p><a href="https://www.instagram.com/yourusername" target="_blank">@yourusername</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="testimonials">
+        <h2>What Our Patients Say</h2>
+        <div class="cards">
+            <div class="card">
+                <p>"The team at Sri Chanda Hospital provided exceptional care during my pregnancy. Their expertise in high-risk cases gave me confidence."</p>
+                <p><strong>- Mrs. Lakshmi, Hyderabad</strong></p>
+            </div>
+            <div class="card">
+                <p>"The cosmetic gynecology services were life-changing. The staff was professional and made me feel comfortable throughout."</p>
+                <p><strong>- Ms. Priya, Karimnagar</strong></p>
+            </div>
+            <div class="card">
+                <p>"Thanks to Sri Chanda’s infertility treatments, I’m now a proud mother. The doctors were compassionate and highly skilled."</p>
+                <p><strong>- Mrs. Anusha, Dilsukhnagar</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="gallery">
+        <h2>Our Hospital Gallery</h2>
+        <div class="gallery">
+            <img src="fertility center.jpeg" alt="Fertility Centre">
+            <img src="ward.jpeg" alt="Gynecology Ward">
+            <img src="surgey.jpeg" alt="Laparoscopic Surgery Room">
+            <img src="consultationroom.jpeg" alt="Consultation Room">
+            <img src="receptionarea.jpeg" alt="Reception Area">
+        </div>
+    </section>
+
+    <section class="section about-hero" id="about">
+        <div class="about-hero-content">
+            <h2>About Sri Chanda Hospital</h2>
+            <div class="about-main-info">
+                <div class="about-text-content">
+                    <h3>Empowering Women’s Health</h3>
+                    <p>Sri Chanda Hospital, established as a multi-specialty healthcare facility, specializes in women’s health, gynecology, fertility, and cosmetic procedures. With locations in Hyderabad and Karimnagar, we offer advanced treatments using state-of-the-art technology, led by expert obstetricians and gynecologists. Our mission is to provide compassionate, patient-centered care that empowers women at every stage of life.</p>
+                    <p>From high-risk pregnancy management to innovative fertility treatments and cosmetic gynecology, we are committed to delivering excellence in healthcare with a focus on comfort and trust.</p>
+                </div>
+                <div class="about-stats-cards">
+                    <div class="about-card">
+                        <h4>Awards & Accreditations</h4>
+                        <ul>
+                            <li>NABH Accredited</li>
+                            <li>Best Fertility Centre 2023</li>
+                            <li>Excellence in Women’s Health</li>
+                        </ul>
+                    </div>
+                    <div class="about-card stats-card">
+                        <div class="stat-box">
+                            <h3>10K+</h3>
+                            <p>Successful Treatments</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>15+</h3>
+                            <p>Years of Excellence</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>50K+</h3>
+                            <p>Happy Patients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2025 Sri Chanda Hospital. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#about">About Us</a>
+                <a href="#specialties">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.facebook.com/srichandrahospital" target="_blank">Facebook</a>
+                <a href="https://www.instagram.com/srichandrahospital" target="_blank">Instagram</a>
+                <a href="https://wa.me/98666321790" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/98666321790" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
